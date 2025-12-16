@@ -1,0 +1,28 @@
+{
+  "name": "ledger-report",
+  "version": "1.0.0",
+  "description": "Node.js Express ADODB Ledger Report System",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "node-adodb": "^5.0.2",
+    "ejs": "^3.1.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "pkg": {
+    "assets": [
+      "views/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ]
+  }
+}
